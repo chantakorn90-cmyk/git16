@@ -101,7 +101,7 @@ export default function Home() {
             <h2 className="text-4xl font-semibold mt-2">สถานที่ยอดนิยม</h2>
           </div>
           <p className="max-w-md text-gray-500 text-sm leading-relaxed">
-            กดเลือกสถานที่ที่คุณสนใจ เพื่อเริ่มต้นการเดินทางแบบ Exclusive ในแบบของคุณ
+            กดเลือกสถานที่ที่คุณสนใจ เพื่อเริ่มต้นการเดินทางแบบ Exclusives ในแบบของคุณ 
           </p>
         </div>
 
